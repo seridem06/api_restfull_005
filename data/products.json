@@ -1,0 +1,32 @@
+[
+  {
+    "id": 2,
+    "nombre": "Camiseta",
+    "precio": 25,
+    "categoriaId": 2
+  },
+  {
+    "id": 3,
+    "nombre": "Arroz 1kg",
+    "precio": 5,
+    "categoriaId": 3
+  },
+  {
+    "id": 4,
+    "nombre": "Lámpara",
+    "precio": 40,
+    "categoriaId": 4
+  },
+  {
+    "id": 5,
+    "nombre": "Auriculares",
+    "precio": 80,
+    "categoriaId": 1
+  },
+  {
+    "id": 6,
+    "nombre": "Pelota de fútbol",
+    "precio": 35,
+    "categoriaId": 5
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "nombre": "Electrónica"
+  },
+  {
+    "id": 2,
+    "nombre": "Ropa"
+  },
+  {
+    "id": 3,
+    "nombre": "Alimentos"
+  },
+  {
+    "id": 4,
+    "nombre": "Hogar"
+  },
+  {
+    "id": 5,
+    "nombre": "Deportes y Fitness"
+  },
+  {
+    "id": 6,
+    "nombre": "Deportes y Fitness"
+  },
+  {
+    "id": 7,
+    "nombre": "Deportes y Fitness"
+  }
+]
